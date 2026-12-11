@@ -29,12 +29,12 @@ Open `index.html` in a browser. No build tools or dependencies are required.
 5. If you want a more detailed experience section, add the real company names, job titles and dates.
 
 ## Publish on GitHub Pages
-1. Create a GitHub repository (for example `sidarth-portfolio`).
-2. Upload the contents of this folder to the repository root. Ensure `index.html` is at the root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select the `main` branch and `/ (root)`, then save.
-6. Wait for GitHub Pages to publish and open the generated website URL.
+
+This repository includes a GitHub Actions workflow that publishes this folder to GitHub Pages whenever a commit is pushed to `main`.
+
+1. In the repository, open **Settings → Pages** and set the source to **GitHub Actions**.
+2. Push a commit to `main` (or run **Deploy portfolio to GitHub Pages** from the **Actions** tab).
+3. After the workflow succeeds, visit <https://sidarthapandian.github.io/portfolio/>.
 
 ## Tech stack
 HTML5 · CSS3 · Vanilla JavaScript
